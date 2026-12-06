@@ -18,3 +18,17 @@ I work at the intersection of data science, analytical problem-solving and intel
 - *Exploring AI* — Curious about what happens when code starts getting intelligent.
 - *Building things* — Because the best way to understand an idea is to make it work.
 
+
+---
+
+## Work With Me
+
+- *Have an interesting idea?* — I'm always open to exploring new projects and collaborations.
+- *Working on something exciting?* — Let's connect, exchange ideas and create something worth sharing.
+- *Opportunities & conversations* — Always happy to connect with people working across data, analytics and AI.
+
+**Have something in mind? Let's connect!**
+
+- [LinkedIn](www.linkedin.com/in/somya-jha-1a7538339)
+- Email: somyantra@gmail.com
+
