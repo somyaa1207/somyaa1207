@@ -1,5 +1,5 @@
- Hey, I'm @Somyaa1207👋
+# Hey, I'm Somya 👋
 
-Exploring patterns. Engineering insights. Building intelligence.
+### Exploring patterns. Engineering insights. Building intelligence.
 
-My work revolves around data science, analytical problem-solving and intelligent systems through code, experiments and real-world projects.
+I work at the intersection of data science, analytical problem-solving and intelligent systems — exploring ideas through code, experiments and real-world projects.
