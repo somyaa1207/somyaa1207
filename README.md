@@ -30,5 +30,5 @@ I work at the intersection of data science, analytical problem-solving and intel
 **Have something in mind? Let's connect!**
 
 - [LinkedIn](www.linkedin.com/in/somya-jha-1a7538339)
-- Email: somyantra@gmail.com
+- somyantra@gmail.com
 
